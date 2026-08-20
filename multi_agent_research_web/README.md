@@ -56,11 +56,6 @@ pip install -r requirements.txt
 cp .env.example .env
 ```
 
-```env
-SILICONFLOW_API_KEY=sk-你的key
-LLM_MODEL_NAME=Qwen/Qwen2.5-7B-Instruct
-LLM_BASE_URL=https://api.siliconflow.cn/v1
-```
 
 API Key 获取地址：https://cloud.siliconflow.cn/account/ak
 
@@ -107,13 +102,3 @@ streamlit run main.py
 5. **查看结果** → 获取论文大纲和参考文献
 6. **知识问答** → 基于已上传文献进行 RAG 问答
 
-## 开发者
-
-**杨俊杰** | 广东工商职业技术大学 · 软件工程
-
-- GitHub: [J-YANG0](https://github.com/J-YANG0)
-- 邮箱: 1399466279@qq.com
-
-## 开源协议
-
-MIT © 2026 Yang Junjie
