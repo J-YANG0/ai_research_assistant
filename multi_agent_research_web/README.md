@@ -56,9 +56,6 @@ pip install -r requirements.txt
 cp .env.example .env
 ```
 
-
-API Key 获取地址：https://cloud.siliconflow.cn/account/ak
-
 ### 5. 启动
 
 ```bash
